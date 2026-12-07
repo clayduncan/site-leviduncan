@@ -34,6 +34,19 @@ export const reviewSources: Record<ReviewSourceKey, ReviewSource> = {
 
 export const reviews: Review[] = [
   {
+    id: 'testimonial-tree-4617032',
+    source: 'testimonial-tree',
+    sourceName: 'Testimonial Tree',
+    sourceUrl:
+      'https://directory.testimonialtree.com/profiles/23CEBF28-684F-41DF-8019-2F5B07249B60',
+    sourceReviewUrl:
+      'https://directory.testimonialtree.com/profiles/23CEBF28-684F-41DF-8019-2F5B07249B60/testimonials/4617032',
+    author: 'Landon W',
+    rating: 5,
+    date: '2026-12-04',
+    text: 'Working with Levi made the process really easy. He was always very responsive and eager to answer any questions that I had.',
+  },
+  {
     id: 'testimonial-tree-4518847',
     source: 'testimonial-tree',
     sourceName: 'Testimonial Tree',
@@ -114,7 +127,7 @@ export const reviews: Review[] = [
 ];
 
 export const reviewStats = {
-  count: 6,
+  count: 7,
   averageRating: 5,
   averageRatingDisplay: '5.0',
   maxRating: 5,
