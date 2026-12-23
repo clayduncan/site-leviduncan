@@ -120,6 +120,12 @@ const navItems = [
     <slot name="schema" />
     <style set:html={globalStyles}></style>
     <style set:html={faceliftStyles}></style>
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script is:inline async src="https://plausible.io/js/pa-_d7EfOVJEtryJEfQxIofn.js"></script>
+    <script is:inline>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init()
+    </script>
   </head>
   <body>
     <header class="site-header" aria-label="Site header">
