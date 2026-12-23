@@ -125,6 +125,14 @@ const navItems = [
     <script is:inline>
       window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
       plausible.init()
+      // Plausible's automatic outbound tracking skips links without a host.
+      // Send only the scheme, never the contact address or message.
+      document.addEventListener('click', (event) => {
+        const link = event.target.closest?.('a[href]')
+        if (link && !link.host && ['tel:', 'mailto:'].includes(link.protocol)) {
+          window.plausible('Outbound Link: Click', { props: { url: link.protocol } })
+        }
+      }, true)
     </script>
   </head>
   <body>
